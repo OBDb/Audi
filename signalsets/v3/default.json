@@ -1583,7 +1583,8 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E6"}, "freq": 1,
   "signals": [
     {"id": "AUDI_KNOCK_RETARD_2", "path": "Engine", "fmt": { "len": 8, "max": 95.25, "min": -96, "mul": 3, "div": 4,             "sign": true, "unit": "degrees" }, "name": "Knock retard 2"},
-    {"id": "AUDI_EOT",            "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "AUDI_EOT",            "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature"},
+    {"id": "AUDI_EOT_7E0",        "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E7"}, "freq": 1,
   "signals": [
@@ -3678,8 +3679,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "202F"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_EOT_VAR_3", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature, variant 3"},
-    {"id": "AUDI_EOT_7E0",   "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature",            "suggestedMetric": "engineOilTemperature"}
+    {"id": "AUDI_EOT_VAR_3",  "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature, variant 3"},
+    {"id": "AUDI_EOT_7E0_V2", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature",            "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2032"}, "freq": 1,
   "signals": [
@@ -6023,9 +6024,9 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3841"}, "freq": 30,
   "signals": [
-    {"id": "AUDI_ODO_V1",        "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729,   "div": 10,                      "unit": "kilometers" },                             "name": "Odometer",          "suggestedMetric": "odometer"},
-    {"id": "AUDI_MQB_TCM_ODO",   "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729.5, "div": 10,                      "unit": "kilometers" },                             "name": "Odometer",          "suggestedMetric": "odometer"},
-    {"id": "AUDI_ODO_TCM_1",     "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 4294967295,                                  "unit": "kilometers" },                             "name": "Odometer (TCM #1)", "suggestedMetric": "odometer"},
+    {"id": "AUDI_ODO_V1",        "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729,   "div": 10,                      "unit": "kilometers" },                             "name": "Odometer"},
+    {"id": "AUDI_MQB_TCM_ODO",   "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729.5, "div": 10,                      "unit": "kilometers" },                             "name": "Odometer"},
+    {"id": "AUDI_ODO_TCM_1",     "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 4294967295,                                  "unit": "kilometers" },                             "name": "Odometer (TCM #1)"},
     {"id": "AUDI_ODO_MILEAGE_1", "path": "Trips", "fmt": { "len": 24, "max": 16777215,                                "unit": "kilometers" },                   "name": "Odometer, mileage 1"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3852"}, "freq": 1,
@@ -8450,7 +8451,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E3B"}, "freq": 1,
   "signals": [
-    {"id": "AUDI_DC_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 16383.75,  "div": 4,  "unit": "volts" }, "name": "DC battery voltage", "suggestedMetric": "starterBatteryVoltage"},
+    {"id": "AUDI_DC_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 16383.75,  "div": 4,  "unit": "volts" }, "name": "DC battery voltage"},
     {"id": "AUDI_HVBAT_V_V2",   "path": "Battery", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E3C"}, "freq": 1,
