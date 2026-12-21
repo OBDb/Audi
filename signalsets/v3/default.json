@@ -126,51 +126,51 @@
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42BB"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_EVAPORATOR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Evaporator temperature"}
+    {"id": "AUDI_EVAPORATOR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "unit": "celsius" }, "name": "Evaporator temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42BC"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_LEFT_FOOTWELL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Left footwell air outlet temperature"}
+    {"id": "AUDI_LEFT_FOOTWELL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Left footwell air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42BD"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_RIGHT_FOOTWELL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Right footwell air outlet temperature"}
+    {"id": "AUDI_RIGHT_FOOTWELL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Right footwell air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42BE"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_LEFT_REAR_HI_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Left rear upper air outlet temperature"}
+    {"id": "AUDI_LEFT_REAR_HI_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Left rear upper air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C0"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_RIGHT_REAR_HI_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Right rear upper air outlet temperature"}
+    {"id": "AUDI_RIGHT_REAR_HI_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Right rear upper air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C1"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_LEFT_REAR_FOOTWELL_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Left rear footwell air outlet temperature"}
+    {"id": "AUDI_LEFT_REAR_FOOTWELL_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Left rear footwell air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C2"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_RIGHT_REAR_FOOTWELL_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Right rear footwell air outlet temperature"}
+    {"id": "AUDI_RIGHT_REAR_FOOTWELL_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Right rear footwell air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C3"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_LEFT_SIDE_AIR_OUTLET_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Left side air outlet temperature"}
+    {"id": "AUDI_LEFT_SIDE_AIR_OUTLET_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Left side air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C4"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_RIGHT_SIDE_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Right side air outlet temperature"}
+    {"id": "AUDI_RIGHT_SIDE_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Right side air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C5"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_LEFT_CENTRAL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Left central air outlet temperature"}
+    {"id": "AUDI_LEFT_CENTRAL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Left central air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C6"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_RIGHT_CENTRAL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Right central air outlet temperature"}
+    {"id": "AUDI_RIGHT_CENTRAL_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Right central air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "42C8"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_FRONT_DEFROST_FLAP_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045, "unit": "celsius" }, "name": "Front defrost flap air outlet temperature"}
+    {"id": "AUDI_FRONT_DEFROST_FLAP_T", "path": "Engine", "fmt": { "len": 16, "max": 4045, "min": -50, "div": 16, "add": -50, "nullmax": 4045.9375, "unit": "celsius" }, "name": "Front defrost flap air outlet temperature"}
   ]},
 { "hdr": "70E", "rax": "778", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "5036"}, "freq": 1,
   "signals": [
@@ -197,8 +197,7 @@
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "13ED"}, "freq": 0.25,
   "signals": [
-    {"id": "AUDI_CPL_CLU_TQ", "path": "Transmission", "fmt": { "len": 16, "max": 65535, "unit": "scalar"  }, "name": "Coupling clutch torque, raw"},
-    {"id": "AUDI_CLU_TQ",     "path": "Transmission", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Clutch torque %"}
+    {"id": "AUDI_CPL_CLU_TQ", "path": "Transmission", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Coupling clutch torque"}
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "1800"}, "freq": 1,
   "signals": [
@@ -310,11 +309,10 @@
   ]},
 { "hdr": "710", "rax": "77A", "dbg": true, "cmd": {"22": "2A0A"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_MQB_BAT_SEN_T", "path": "Battery", "fmt": {          "len": 8,  "max": 215,        "min": -40, "add": -40, "unit": "celsius"    }, "name": "Battery sensor temperature"},
-    {"id": "AUDI_ODO_3",         "path": "Trips",   "fmt": {          "len": 32, "max": 255,                                "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"},
-    {"id": "AUDI_ODO_V3",        "path": "Trips",   "fmt": {          "len": 32, "max": 4294967295,                         "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"},
-    {"id": "AUDI_MQB_ODO",       "path": "Trips",   "fmt": {"bix": 8, "len": 24, "max": 16777175,                           "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"},
-    {"id": "AUDI_ODO_V2",        "path": "Trips",   "fmt": {"bix": 8, "len": 24, "max": 16777175,   "min": -40, "add": -40, "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"}
+    {"id": "AUDI_MQB_BAT_SEN_T", "path": "Battery", "fmt": {          "len": 8,  "max": 215,      "min": -40, "add": -40, "unit": "celsius"    }, "name": "Battery sensor temperature"},
+    {"id": "AUDI_ODO_V3",        "path": "Trips",   "fmt": {          "len": 32, "max": 255,                              "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"},
+    {"id": "AUDI_MQB_ODO",       "path": "Trips",   "fmt": {"bix": 8, "len": 24, "max": 16777175,                         "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"},
+    {"id": "AUDI_ODO_V2",        "path": "Trips",   "fmt": {"bix": 8, "len": 24, "max": 16777175, "min": -40, "add": -40, "unit": "kilometers" }, "name": "Odometer",                   "suggestedMetric": "odometer"}
   ]},
 { "hdr": "710", "rax": "77A", "dbg": true, "cmd": {"22": "2A0B"}, "freq": 5,
   "signals": [
@@ -465,21 +463,6 @@
     {"id": "AUDI_STEER_WHEEL_ANGLE", "path": "Tires", "fmt": { "len": 16, "max": 780,      "min": -750,     "div": 8, "add": -750,               "unit": "degrees" }, "name": "Steering wheel angle"},
     {"id": "AUDI_MQB_SWA",           "path": "Tires", "fmt": { "len": 16, "max": 4095.935, "min": -4095.94, "div": 8, "add": 0.06, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"}
   ]},
-{ "hdr": "713", "dbg": true, "cmd": {"22": "2B1B"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_TIRE_FL_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,  "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
-    {"id": "AUDI_TIRE_FL_SPD_V3_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
-  ]},
-{ "hdr": "713", "dbg": true, "cmd": {"22": "2B1C"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_TIRE_FR_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,  "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
-    {"id": "AUDI_TIRE_FR_SPD_V3_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
-  ]},
-{ "hdr": "713", "dbg": true, "cmd": {"22": "2B1D"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_TIRE_RL_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,  "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
-    {"id": "AUDI_TIRE_RL_SPD_V3_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
-  ]},
 { "hdr": "713", "dbg": true, "cmd": {"22": "2B1E"}, "freq": 30,
   "signals": [
     {"id": "AUDI_TIRE_RR_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,                   "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"},
@@ -605,6 +588,21 @@
   "signals": [
     {"id": "AUDI_P_BRAKE_SERVO_UNIT", "path": "Control", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "unknown" }, "name": "Pressure in brake servo unit"}
   ]},
+{ "hdr": "713", "rax": "77D", "dbg": true, "cmd": {"22": "2B1B"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_TIRE_FL_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,  "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
+    {"id": "AUDI_TIRE_FL_SPD_V3_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
+  ]},
+{ "hdr": "713", "rax": "77D", "dbg": true, "cmd": {"22": "2B1C"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_TIRE_FR_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,  "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
+    {"id": "AUDI_TIRE_FR_SPD_V3_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
+  ]},
+{ "hdr": "713", "rax": "77D", "dbg": true, "cmd": {"22": "2B1D"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_TIRE_RL_SPD_V3",    "path": "Movement", "fmt": { "len": 16, "max": 1000,           "div": 10,  "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
+    {"id": "AUDI_TIRE_RL_SPD_V3_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
+  ]},
 { "hdr": "713", "rax": "77D", "fcm1": true, "dbg": true, "cmd": {"22": "2B21"}, "freq": 1,
   "signals": [
     {"id": "AUDI_BRAKE_P_713", "path": "Control", "fmt": { "len": 16, "max": 458.8288, "min": -543.8501, "mul": 152999, "div": 10000000, "add": -42.503, "sign": true, "unit": "bars" }, "name": "Brake pressure"},
@@ -618,27 +616,6 @@
   "signals": [
     {"id": "AUDI_TRIP_USE_SHORT", "path": "Trips", "fmt": {"bix": 238, "len": 18, "max": 131, "min": -131, "div": 1000, "sign": true, "unit": "kilowattHoursPer100Miles" }, "name": "Trip consumption, short"}
   ]},
-{ "hdr": "714", "dbg": true, "cmd": {"22": "202F"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_EOT_V3",     "path": "Engine", "fmt": { "len": 8, "max": 255,             "add": -58, "unit": "scalar"  }, "name": "Engine oil temperature"},
-    {"id": "AUDI_PQ35_OIL_T", "path": "Engine", "fmt": { "len": 8, "max": 197, "min": -58, "add": -58, "unit": "celsius" }, "name": "Oil temperature",        "suggestedMetric": "engineOilTemperature"},
-    {"id": "AUDI_EOT_714",    "path": "Engine", "fmt": { "len": 8, "max": 197,             "add": -58, "unit": "scalar"  }, "name": "Engine oil temperature"}
-  ]},
-{ "hdr": "714", "dbg": true, "cmd": {"22": "2203"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_ODO_DASH", "path": "Trips", "fmt": { "len": 24, "max": 255,                 "unit": "kilometers" }, "name": "Odometer (dash)", "suggestedMetric": "odometer"},
-    {"id": "AUDI_PQ35_ODO", "path": "Trips", "fmt": { "len": 16, "max": 655350,   "mul": 10, "unit": "kilometers" }, "name": "Odometer",        "suggestedMetric": "odometer"},
-    {"id": "AUDI_ODO_714",  "path": "Trips", "fmt": { "len": 24, "max": 16777215,            "unit": "kilometers" }, "name": "Odometer",        "suggestedMetric": "odometer"}
-  ]},
-{ "hdr": "714", "dbg": true, "cmd": {"22": "229A"}, "freq": 1,
-  "signals": [
-    {"id": "AUDI_FLV",     "path": "Fuel", "fmt": { "len": 16, "max": 255,      "div": 8, "unit": "liters" }, "name": "Fuel remaining",   "suggestedMetric": "fuelTankLevel"},
-    {"id": "AUDI_FLI_714", "path": "Fuel", "fmt": { "len": 16, "max": 8191.875, "div": 8, "unit": "liters" }, "name": "Fuel level input", "suggestedMetric": "fuelTankLevel"}
-  ]},
-{ "hdr": "714", "dbg": true, "cmd": {"22": "22B0"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_FLI_VOL", "path": "Fuel", "fmt": {"bix": 336, "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel level (volume)"}
-  ]},
 { "hdr": "714", "dbg": true, "cmd": {"22": "22E0"}, "freq": 1,
   "signals": [
     {"id": "AUDI_RANGE_DSP", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Range remaining, displayed", "suggestedMetric": "electricRange"}
@@ -647,7 +624,7 @@
   "signals": [
     {"id": "AUDI_INTERIOR_T", "path": "Climate", "fmt": { "len": 16, "max": 255,    "div": 10, "unit": "celsius" }, "name": "Interior air temperature"},
     {"id": "AUDI_CABIN_T_V2", "path": "Engine",  "fmt": { "len": 16, "max": 6553,   "div": 10, "unit": "celsius" }, "name": "Cabin temperature"},
-    {"id": "AUDI_IAT_V2",     "path": "Engine",  "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Cabin temperature"}
+    {"id": "AUDI_IAT_V2",     "path": "Climate", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Interior air temperature"}
   ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "02BD"}, "freq": 30,
   "signals": [
@@ -657,6 +634,17 @@
   "signals": [
     {"id": "AUDI_AAT",                "path": "Climate", "fmt": { "len": 8, "max": 77.5, "min": -50,             "div": 2, "add": -50, "unit": "celsius" }, "name": "Ambient air temperature", "description": "More testing of this parameter is needed"},
     {"id": "AUDI_DASH_AMBIENT_AIR_T", "path": "Engine",  "fmt": { "len": 8, "max": 77.5, "min": -50, "mul": 0.5,           "add": -50, "unit": "celsius" }, "name": "Ambient air temperature"}
+  ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "202F"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_EOT_V3",     "path": "Engine", "fmt": { "len": 8, "max": 197, "min": -58, "add": -58, "unit": "celsius" }, "name": "Engine oil temperature"},
+    {"id": "AUDI_PQ35_OIL_T", "path": "Engine", "fmt": { "len": 8, "max": 197, "min": -58, "add": -58, "unit": "celsius" }, "name": "Oil temperature",        "suggestedMetric": "engineOilTemperature"},
+    {"id": "AUDI_EOT_714",    "path": "Engine", "fmt": { "len": 8, "max": 197,             "add": -58, "unit": "scalar"  }, "name": "Engine oil temperature"}
+  ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "2203"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_ODO_DASH", "path": "Trips", "fmt": { "len": 24, "max": 16777215,            "unit": "kilometers" }, "name": "Odometer, dash", "suggestedMetric": "odometer"},
+    {"id": "AUDI_PQ35_ODO", "path": "Trips", "fmt": { "len": 16, "max": 655350,   "mul": 10, "unit": "kilometers" }, "name": "Odometer",       "suggestedMetric": "odometer"}
   ]},
 { "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "2206"}, "freq": 1,
   "signals": [
@@ -691,6 +679,10 @@
   "signals": [
     {"id": "AUDI_FUEL_AVG", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel consumption, average"}
   ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "229A"}, "freq": 1,
+  "signals": [
+    {"id": "AUDI_FLV", "path": "Fuel", "fmt": { "len": 16, "max": 8191.875, "div": 8, "unit": "liters" }, "name": "Fuel remaining", "suggestedMetric": "fuelTankLevel"}
+  ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A0"}, "freq": 30,
   "signals": [
     {"id": "AUDI_SRV_OIL_DIST_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Oil change service: distance interval"}
@@ -715,32 +707,36 @@
   "signals": [
     {"id": "AUDI_SRV_INSP_DAYS_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Inspection service: days since last service"}
   ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "22B0"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_FLI_VOL", "path": "Fuel", "fmt": {"bix": 336, "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel level (volume)"}
+  ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22B8"}, "freq": 30,
   "signals": [
     {"id": "AUDI_ODO_MILEAGE_HR",  "path": "Trips", "fmt": { "len": 32, "max": 4294967,    "div": 1000, "unit": "kilometers" }, "name": "Odometer, mileage, HR", "suggestedMetric": "odometer"},
     {"id": "AUDI_714_22B8_B0_RAW", "path": "Trips", "fmt": { "len": 32, "max": 4294967295,              "unit": "scalar"     }, "name": "Read 22B8 byte 0, raw"}
   ]},
-{ "hdr": "715", "dbg": true, "cmd": {"22": "2353"}, "freq": 3600,
+{ "hdr": "715", "rax": "77F", "dbg": true, "cmd": {"22": "2353"}, "freq": 3600,
   "signals": [
     {"id": "AUDI_CRSH_FRONT",      "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, front"},
     {"id": "AUDI_CRASH_CNT_FRONT", "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, front"}
   ]},
-{ "hdr": "715", "dbg": true, "cmd": {"22": "2354"}, "freq": 3600,
+{ "hdr": "715", "rax": "77F", "dbg": true, "cmd": {"22": "2354"}, "freq": 3600,
   "signals": [
     {"id": "AUDI_CRASH_CNT_DRVR", "path": "Stats", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, driver side"},
     {"id": "AUDI_CRASH_DRVR",     "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, driver side"}
   ]},
-{ "hdr": "715", "dbg": true, "cmd": {"22": "2355"}, "freq": 3600,
+{ "hdr": "715", "rax": "77F", "dbg": true, "cmd": {"22": "2355"}, "freq": 3600,
   "signals": [
     {"id": "AUDI_CRASH_CNT_PSNGR", "path": "Stats", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, passenger side"},
     {"id": "AUDI_CRASH_PASS",      "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, passenger side"}
   ]},
-{ "hdr": "715", "dbg": true, "cmd": {"22": "2356"}, "freq": 3600,
+{ "hdr": "715", "rax": "77F", "dbg": true, "cmd": {"22": "2356"}, "freq": 3600,
   "signals": [
     {"id": "AUDI_CRASH_CNT_REAR", "path": "Stats", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, rear"},
     {"id": "AUDI_CRASH_REAR",     "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, rear"}
   ]},
-{ "hdr": "715", "dbg": true, "cmd": {"22": "2357"}, "freq": 3600,
+{ "hdr": "715", "rax": "77F", "dbg": true, "cmd": {"22": "2357"}, "freq": 3600,
   "signals": [
     {"id": "AUDI_CRASH_CNT_ROLL",     "path": "Stats", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crashes, rollover"},
     {"id": "AUDI_CRASH_CNT_ROLLOVER", "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, rollover"}
@@ -807,7 +803,7 @@
   ]},
 { "hdr": "71D", "rax": "787", "fcm1": true, "dbg": true, "cmd": {"22": "F40C"}, "freq": 0.25,
   "signals": [
-    {"id": "AUDI_RPM_71D", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
+    {"id": "AUDI_RPM_71D", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
   ]},
 { "hdr": "71E", "rax": "788", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "F105"}, "freq": 1,
   "signals": [
@@ -976,11 +972,6 @@
   "signals": [
     {"id": "AUDI_E_TRON_HVBAT_KWH", "path": "Battery", "fmt": { "len": 16, "max": 3276.75, "div": 20, "unit": "kilowattHours" }, "name": "HV battery energy", "suggestedMetric": "tractionBatteryCapacity", "description": "Energy stored in the high voltage battery"}
   ]},
-{ "hdr": "746", "fcm1": true, "dbg": true, "cmd": {"22": "27C4"}, "freq": 30,
-  "signals": [
-    {"id": "AUDI_WNDSHLD_TEMP",    "path": "Climate", "fmt": {           "len": 8, "max": 108.08, "min": -38.8, "mul": 0.576,           "add": -38.8, "unit": "celsius" }, "name": "Windshield temperature"},
-    {"id": "AUDI_HVAC_INSIDE_HUM", "path": "Climate", "fmt": {"bix": 32, "len": 8, "max": 100,                                "div": 2,               "unit": "percent" }, "name": "Humidity, inside"}
-  ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0800"}, "freq": 1,
   "signals": [
     {"id": "AUDI_AC_COMPRESSOR_PWR_ACT", "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535,                   "unit": "watts" }, "name": "A/C compressor power, actual"},
@@ -1098,6 +1089,11 @@
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "27C3"}, "freq": 1,
   "signals": [
     {"id": "AUDI_HVAC_OUTSIDE_HUM", "path": "Climate", "fmt": {"bix": 56, "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "Outside humidity"}
+  ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "27C4"}, "freq": 30,
+  "signals": [
+    {"id": "AUDI_WNDSHLD_TEMP",    "path": "Climate", "fmt": {           "len": 8, "max": 108.08, "min": -38.8, "mul": 0.576,           "add": -38.8, "unit": "celsius" }, "name": "Windshield temperature"},
+    {"id": "AUDI_HVAC_INSIDE_HUM", "path": "Climate", "fmt": {"bix": 32, "len": 8, "max": 100,                                "div": 2,               "unit": "percent" }, "name": "Humidity, inside"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "27D6"}, "freq": 1,
   "signals": [
@@ -1608,7 +1604,7 @@
   "signals": [
     {"id": "AUDI_ODO_7E0",      "path": "Trips",  "fmt": { "len": 32, "max": 4000000000,                                                     "unit": "kilometers" }, "name": "Odometer",                           "suggestedMetric": "odometer"},
     {"id": "AUDI_ODO_V2",       "path": "Trips",  "fmt": { "len": 32, "max": 4294967295,                                                     "unit": "kilometers" }, "name": "Odometer",                           "suggestedMetric": "odometer"},
-    {"id": "AUDI_ODO_2",        "path": "Trips",  "fmt": { "len": 32, "max": 4294967295,                              "nullmax": 2147483647, "unit": "kilometers" }, "name": "Odometer (alternative)",             "suggestedMetric": "odometer"},
+    {"id": "AUDI_ODO_2",        "path": "Trips",  "fmt": { "len": 32, "max": 4294967295,                              "nullmax": 2147483647, "unit": "kilometers" }, "name": "Odometer, alternative",              "suggestedMetric": "odometer"},
     {"id": "AUDI_ECM_10E0_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,                                                          "unit": "scalar"     }, "name": "Engine module 10E0, raw"},
     {"id": "AUDI_10E0_RAW",     "path": "Engine", "fmt": { "len": 16, "max": 32767,      "min": -32768, "sign": true,                        "unit": "scalar"     }, "name": "Engine read 10E0, signed raw count"}
   ]},
@@ -1638,8 +1634,8 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E6"}, "freq": 1,
   "signals": [
     {"id": "AUDI_KNOCK_RETARD_2", "path": "Engine", "fmt": { "len": 8, "max": 95.25, "min": -96, "mul": 3, "div": 4,             "sign": true, "unit": "degrees" }, "name": "Knock retard 2"},
-    {"id": "AUDI_EOT",            "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "AUDI_EOT_7E0",        "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "AUDI_EOT_7E0",        "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"},
+    {"id": "AUDI_EOT",            "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E7"}, "freq": 1,
   "signals": [
@@ -3757,8 +3753,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "202F"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_EOT_VAR_3",  "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature, variant 3"},
-    {"id": "AUDI_EOT_7E0_V2", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature",            "suggestedMetric": "engineOilTemperature"}
+    {"id": "AUDI_EOT_VAR_3",  "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1,               "unit": "celsius" }, "name": "Engine oil temperature, variant 3"},
+    {"id": "AUDI_EOT_7E0_V2", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1,               "unit": "celsius" }, "name": "Engine oil temperature",            "suggestedMetric": "engineOilTemperature"},
+    {"id": "AUDI_EOT_7E0_2",  "path": "Engine", "fmt": { "len": 16, "max": 3003,   "min": -3549,  "div": 10, "add": -273.1, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature",            "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2032"}, "freq": 1,
   "signals": [
@@ -4953,8 +4950,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F40C"}, "freq": 0.25,
   "signals": [
-    {"id": "AUDI_RPM_7E0_V2", "path": "Movement", "fmt": { "len": 16, "max": 7000,  "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"},
-    {"id": "AUDI_RPM_V2",     "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
+    {"id": "AUDI_RPM_7E0_V2", "path": "Movement", "fmt": { "len": 16, "max": 7000, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"},
+    {"id": "AUDI_RPM_V2",     "path": "Movement", "fmt": { "len": 16, "max": 7000, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F40D"}, "freq": 0.25,
   "signals": [
