@@ -20,9 +20,11 @@
     {"id": "AUDI_TP_1",      "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire #1 pressure"},
     {"id": "AUDI_TP_RL",     "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25,   "unit": "bars"    }, "name": "Rear left tire current pressure",      "suggestedMetric": "rearLeftTirePressure"},
     {"id": "AUDI_TT_FR",     "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 127,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Front right tire temperature",         "suggestedMetric": "frontRightTireTemperature"},
+    {"id": "AUDI_TIRE_P_FR", "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Front right tire pressure",            "suggestedMetric": "frontRightTirePressure"},
     {"id": "AUDI_TT_RL",     "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Rear left tire temperature",           "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "AUDI_TT_1",      "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Tire 1 temperature",                   "suggestedMetric": "frontLeftTireTemperature"},
     {"id": "AUDI_TP_SET_FR", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 6.375,             "div": 40,                              "unit": "bars"    }, "name": "Front right tire pressure, set point"},
+    {"id": "AUDI_TIRE_T_FR", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 215,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Front right tire temperature",         "suggestedMetric": "frontRightTireTemperature"},
     {"id": "AUDI_TPS_RL",    "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25.5, "unit": "bars"    }, "name": "Rear left tire specified pressure"},
     {"id": "AUDI_TPS_1",     "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire 1 specified pressure"},
     {"id": "AUDI_TPW_RL",    "path": "Tires", "fmt": {"bix": 72, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Rear left tire warning pressure"},
@@ -41,8 +43,10 @@
     {"id": "AUDI_TP_2",      "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire #2 pressure"},
     {"id": "AUDI_TP_FR_V2",  "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25,   "unit": "bars"    }, "name": "Front right tire current pressure",   "suggestedMetric": "frontRightTirePressure"},
     {"id": "AUDI_TT_FL",     "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 127,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Front left tire temperature",         "suggestedMetric": "frontLeftTireTemperature"},
+    {"id": "AUDI_TIRE_P_FL", "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Front left tire pressure",            "suggestedMetric": "frontLeftTirePressure"},
     {"id": "AUDI_TT_FR_V2",  "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Front right tire temperature",        "suggestedMetric": "frontRightTireTemperature"},
     {"id": "AUDI_TP_SET_FL", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 6.375,             "div": 40,                              "unit": "bars"    }, "name": "Front left tire pressure, set point"},
+    {"id": "AUDI_TIRE_T_FL", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 215,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Front left tire temperature",         "suggestedMetric": "frontLeftTireTemperature"},
     {"id": "AUDI_TPS_FR",    "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25.5, "unit": "bars"    }, "name": "Front right tire specified pressure"},
     {"id": "AUDI_TPS_2",     "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire 2 specified pressure"},
     {"id": "AUDI_TPW_FR",    "path": "Tires", "fmt": {"bix": 72, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Front right tire warning pressure"},
@@ -61,9 +65,11 @@
     {"id": "AUDI_TP_3",      "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire #3 pressure"},
     {"id": "AUDI_TP_RR",     "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25,   "unit": "bars"    }, "name": "Rear right tire current pressure",   "suggestedMetric": "rearRightTirePressure"},
     {"id": "AUDI_TT_RL_V2",  "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 127,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Rear left tire temperature",         "suggestedMetric": "rearLeftTireTemperature"},
+    {"id": "AUDI_TIRE_P_RL", "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Rear left tire pressure",            "suggestedMetric": "rearLeftTirePressure"},
     {"id": "AUDI_TT_RR",     "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Rear right tire temperature",        "suggestedMetric": "rearRightTireTemperature"},
     {"id": "AUDI_TT_3",      "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Tire 3 temperature",                 "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "AUDI_TP_SET_RL", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 6.375,             "div": 40,                              "unit": "bars"    }, "name": "Rear left tire pressure, set point"},
+    {"id": "AUDI_TIRE_T_RL", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 215,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Rear left tire temperature",         "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "AUDI_TPS_RR",    "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25.5, "unit": "bars"    }, "name": "Rear right tire specified pressure"},
     {"id": "AUDI_TPS_3",     "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire 3 specified pressure"},
     {"id": "AUDI_TPW_RR",    "path": "Tires", "fmt": {"bix": 72, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Rear right tire warning pressure"},
@@ -82,9 +88,11 @@
     {"id": "AUDI_TP_4",      "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire #4 pressure"},
     {"id": "AUDI_TP_FL_V2",  "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25,   "unit": "bars"    }, "name": "Front left tire current pressure",    "suggestedMetric": "frontLeftTirePressure"},
     {"id": "AUDI_TT_RR_V2",  "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 127,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Rear right tire temperature",         "suggestedMetric": "rearRightTireTemperature"},
+    {"id": "AUDI_TIRE_P_RR", "path": "Tires", "fmt": {"bix": 48, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Rear right tire pressure",            "suggestedMetric": "rearRightTirePressure"},
     {"id": "AUDI_TT_FL_V2",  "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Front left tire temperature",         "suggestedMetric": "frontLeftTireTemperature"},
     {"id": "AUDI_TT_4",      "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 100,                          "add": -40, "nullmax": 100,  "unit": "celsius" }, "name": "Tire 4 temperature",                  "suggestedMetric": "rearRightTireTemperature"},
     {"id": "AUDI_TP_SET_RR", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 6.375,             "div": 40,                              "unit": "bars"    }, "name": "Rear right tire pressure, set point"},
+    {"id": "AUDI_TIRE_T_RR", "path": "Tires", "fmt": {"bix": 56, "len": 8,  "max": 215,   "min": -40,            "add": -40, "nullmax": 127,  "unit": "celsius" }, "name": "Rear right tire temperature",         "suggestedMetric": "rearRightTireTemperature"},
     {"id": "AUDI_TPS_FL",    "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,             "nullmax": 25.5, "unit": "bars"    }, "name": "Front left tire specified pressure"},
     {"id": "AUDI_TPS_4",     "path": "Tires", "fmt": {"bix": 64, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Tire 4 specified pressure"},
     {"id": "AUDI_TPW_FL",    "path": "Tires", "fmt": {"bix": 72, "len": 8,  "max": 25.5,              "div": 10,                              "unit": "bars"    }, "name": "Front left tire warning pressure"},
@@ -639,7 +647,7 @@
   "signals": [
     {"id": "AUDI_INTERIOR_T", "path": "Climate", "fmt": { "len": 16, "max": 255,    "div": 10, "unit": "celsius" }, "name": "Interior air temperature"},
     {"id": "AUDI_CABIN_T_V2", "path": "Engine",  "fmt": { "len": 16, "max": 6553,   "div": 10, "unit": "celsius" }, "name": "Cabin temperature"},
-    {"id": "AUDI_IAT",        "path": "Engine",  "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Cabin temperature"}
+    {"id": "AUDI_IAT_V2",     "path": "Engine",  "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "02BD"}, "freq": 30,
   "signals": [
@@ -1269,6 +1277,10 @@
   "signals": [
     {"id": "AUDI_FLI_7E0", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1009"}, "freq": 0.25,
+  "signals": [
+    {"id": "AUDI_VSS_FILTERED", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed, filtered", "suggestedMetric": "speed"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "100B"}, "freq": 1,
   "signals": [
     {"id": "AUDI_ENG_RADIATOR_FAN_REQ", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engine radiator fan request"}
@@ -1288,6 +1300,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1010"}, "freq": 0.25,
   "signals": [
     {"id": "AUDI_ENG_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1014"}, "freq": 0.25,
+  "signals": [
+    {"id": "AUDI_GEAR_V3", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engaged gear"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1017"}, "freq": 1,
   "signals": [
@@ -1696,7 +1712,8 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1100"}, "freq": 1,
   "signals": [
     {"id": "AUDI_PQ35_INJ_DEV_CYL_3", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection amount deviation cylinder 3"},
-    {"id": "AUDI_INJ_QTY_DEV_CYL_4",  "path": "Engine", "fmt": { "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection quantity deviation cylinder 4"}
+    {"id": "AUDI_INJ_QTY_DEV_CYL_4",  "path": "Engine", "fmt": { "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Injection quantity deviation cylinder 4"},
+    {"id": "AUDI_ECT",                "path": "Engine", "fmt": { "len": 16, "max": 511.99,                 "div": 128,               "unit": "celsius" }, "name": "Engine coolant temperature",              "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1102"}, "freq": 5,
   "signals": [
@@ -1808,7 +1825,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1129"}, "freq": 3600,
   "signals": [
-    {"id": "AUDI_PQ35_COMPRESSION_TEST_CYL_1", "path": "Engine", "fmt": { "len": 16, "max": 16383.5, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Compression test cylinder 1"}
+    {"id": "AUDI_PQ35_COMPRESSION_TEST_CYL_1", "path": "Engine", "fmt": { "len": 16, "max": 16383.5, "min": -16384, "div": 2,   "sign": true,                 "unit": "rpm"     }, "name": "Compression test cylinder 1"},
+    {"id": "AUDI_IAT",                         "path": "Engine", "fmt": { "len": 16, "max": 511.99,                 "div": 128,               "nullmax": 200, "unit": "celsius" }, "name": "Intake air temperature",      "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "112A"}, "freq": 3600,
   "signals": [
@@ -2546,6 +2564,10 @@
   "signals": [
     {"id": "AUDI_PQ35_MEAN_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 2047,            "div": 32,   "unit": "unknown" }, "name": "Mean engine air mass"},
     {"id": "AUDI_LOW_PRESS_EGR",      "path": "Engine", "fmt": { "len": 16, "max": 799,  "mul": 25, "div": 2048, "unit": "percent" }, "name": "Low press. EGR closing"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1328"}, "freq": 5,
+  "signals": [
+    {"id": "AUDI_PDK_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "1334"}, "freq": 1,
   "signals": [
@@ -3478,6 +3500,10 @@
   "signals": [
     {"id": "AUDI_MQB_FUEL_FILTER_WATER_LEVEL_SENSOR_1", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel filter: water level sensor 1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1A01"}, "freq": 1,
+  "signals": [
+    {"id": "AUDI_CHARGE_P_RAW", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Charge air pressure, raw"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "1A6C"}, "freq": 1,
   "signals": [
     {"id": "AUDI_REDUCING_AGENT_TANK_ACT", "path": "Engine", "fmt": { "len": 16, "max": 131, "div": 500, "unit": "liters" }, "name": "Reducing agent tank volume, act. value filtered"}
@@ -3613,6 +3639,14 @@
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "1B11"}, "freq": 1,
   "signals": [
     {"id": "AUDI_CHG_AIR_P_ACTUATOR_7E0", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Charge air pressure actuator position digit.value"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D00"}, "freq": 1,
+  "signals": [
+    {"id": "AUDI_MAP", "path": "Engine", "fmt": { "len": 16, "max": 511.99, "div": 128, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D01"}, "freq": 1,
+  "signals": [
+    {"id": "AUDI_MAP_REQ_RAW", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Commanded intake manifold pressure, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2000"}, "freq": 1,
   "signals": [
@@ -3978,6 +4012,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24FC"}, "freq": 30,
   "signals": [
     {"id": "AUDI_FLI_INPUT_VAR_2", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel level input, variant 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "2564"}, "freq": 1,
+  "signals": [
+    {"id": "AUDI_BOOST_P_REQ_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Requested boost pressure, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "25CD"}, "freq": 1,
   "signals": [
@@ -4458,6 +4496,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "400E"}, "freq": 0.25,
   "signals": [
     {"id": "AUDI_DPF_STATISTICS_AVG_V2", "path": "Battery", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Diesel particulate filter statistics, average RPM in charge cycle"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4010"}, "freq": 0.25,
+  "signals": [
+    {"id": "AUDI_BRAKE_P_V2", "path": "Control", "fmt": {"bix": 80, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Brake pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "4017"}, "freq": 5,
   "signals": [
@@ -8144,7 +8186,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "11BD"}, "freq": 5,
   "signals": [
-    {"id": "AUDI_EOT_FC00", "path": "Engine", "fmt": { "len": 16, "max": 3003.6, "min": -3549.9, "div": 10, "add": -273.1, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "AUDI_EOT_FC00_V2", "path": "Engine", "fmt": { "len": 16, "max": 3003.6, "min": -3549.9, "div": 10, "add": -273.1, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature"}
   ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "120E"}, "freq": 1,
   "signals": [
@@ -8225,6 +8267,10 @@
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "2055"}, "freq": 1,
   "signals": [
     {"id": "AUDI_RADIATOR_FAN_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Radiator fan duty"}
+  ]},
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "20A1"}, "freq": 5,
+  "signals": [
+    {"id": "AUDI_EOT_FC00", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "24FC"}, "freq": 1,
   "signals": [
